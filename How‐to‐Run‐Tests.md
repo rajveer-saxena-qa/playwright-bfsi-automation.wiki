@@ -34,9 +34,13 @@ npx playwright test --project=chromium
 npx playwright show-report
 
 ## Test Types
-Smoke — Critical happy path — run after every deployment
-Regression — Full positive negative edge coverage — run before release
-Sanity — Quick stability check — run after environment changes
+
+| Type | Purpose | When to Run | Command |
+|---|---|---|---|
+| 🟢 Smoke | Validates critical happy path flows only | After every deployment or code change | `npx playwright test tests/smoke` |
+| 🔵 Regression | Full positive negative and edge case coverage | Before every release or major change | `npx playwright test tests/regression` |
+| 🟡 Sanity | Quick stability check of core navigation | After environment changes or restarts | `npx playwright test tests/sanity` |
+| 🔘 All | Complete suite — all 27 test cases | Full regression cycle | `npx playwright test` |
 
 ## Known Limitations
 Tests run against Guru99 demo site which is a free shared server.
