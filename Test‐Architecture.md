@@ -4,39 +4,21 @@
 ai-qa-portfolio/
 │
 ├── tests/
-│   ├── smoke/                          # Critical happy path tests
-│   │   ├── tc-login-positive-smoke.spec.js
-│   │   ├── tc-new-customer-positive-smoke.spec.js
-│   │   ├── tc-new-account-positive-smoke.spec.js
-│   │   ├── tc-edit-customer-positive-smoke.spec.js
-│   │   ├── tc-withdrawal-positive-smoke.spec.js
-│   │   ├── tc-fund-transfer-positive-smoke.spec.js
-│   │   └── tc-logout-positive-smoke.spec.js
-│   │
-│   ├── regression/                     # Negative and edge case tests
-│   │   ├── tc-login-negative-edge-regression.spec.js
-│   │   ├── tc-homepage-regression.spec.js
-│   │   ├── tc-new-customer-negative-edge-regression.spec.js
-│   │   ├── tc-new-account-negative-edge-regression.spec.js
-│   │   ├── tc-edit-customer-negative-regression.spec.js
-│   │   ├── tc-withdrawal-negative-regression.spec.js
-│   │   └── tc-fund-transfer-negative-regression.spec.js
-│   │
-│   └── sanity/                         # Quick stability check tests
-│       └── tc-homepage-sanity.spec.js
+│   ├── smoke/          # Critical happy path
+│   ├── regression/     # Negative and edge cases
+│   └── sanity/         # Quick stability check
 │
 ├── utils/
-│   ├── loginHelper.js                  # Reusable login utility
-│   └── menuItems.js                    # Centralized menu item arrays
+│   ├── loginHelper.js  # Reusable login utility
+│   └── menuItems.js    # Menu item arrays
 │
 ├── testdata/
-│   └── customerData.json               # Shared dynamic test data
+│   └── customerData.json  # Shared test data
 │
-├── playwright.config.js                # Global Playwright configuration
-├── .env                                # Credentials — gitignored
-├── .gitignore                          # Git ignore rules
-├── package.json                        # Node dependencies
-└── README.md                           # Portfolio overview
+├── playwright.config.js   # Global config
+├── .env                   # Credentials (gitignored)
+├── package.json           # Dependencies
+└── README.md              # Portfolio overview
 
 ## Key Utilities
 
