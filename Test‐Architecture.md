@@ -1,24 +1,23 @@
 # Test Architecture
 
 ## Folder Structure
-ai-qa-portfolio/
-│
-├── tests/
-│   ├── smoke/          # Critical happy path
-│   ├── regression/     # Negative and edge cases
-│   └── sanity/         # Quick stability check
-│
-├── utils/
-│   ├── loginHelper.js  # Reusable login utility
-│   └── menuItems.js    # Menu item arrays
-│
-├── testdata/
-│   └── customerData.json  # Shared test data
-│
-├── playwright.config.js   # Global config
-├── .env                   # Credentials (gitignored)
-├── package.json           # Dependencies
-└── README.md              # Portfolio overview
+
+- 📁 **tests/**
+  - 📁 **smoke/** — Critical happy path tests
+  - 📁 **regression/** — Negative and edge case tests
+  - 📁 **sanity/** — Quick stability check tests
+
+- 📁 **utils/**
+  - 📄 **loginHelper.js** — Reusable login utility
+  - 📄 **menuItems.js** — Centralized menu item arrays
+
+- 📁 **testdata/**
+  - 📄 **customerData.json** — Shared dynamic test data
+
+- 📄 **playwright.config.js** — Global Playwright configuration
+- 📄 **.env** — Credentials (gitignored)
+- 📄 **package.json** — Node dependencies
+- 📄 **README.md** — Portfolio overview
 
 ## Key Utilities
 
