@@ -21,31 +21,36 @@ Pass Rate: 100%
 | **Total** | **TC001 — TC027** | **27** | **9** | **17** | **1** | **✅ All Pass** |
 
 ## Data Flow
-┌─────────────────────────────────┐
-│         New Customer            │
-│  TC010 — Creates Male Customer  │
-│  TC011 — Creates Female Customer│
-│  Saves → Customer ID to JSON    │
-└────────────┬────────────────────┘
-│ Customer ID
-▼
-┌─────────────────────────────────┐
-│         New Account             │
-│  TC012 — Creates Savings Account│
-│  TC013 — Creates Current Account│
-│  Reads ← Customer ID from JSON  │
-│  Saves → Account Number to JSON │
-└────────┬────────────────────────┘
-│                    │
-│ Customer ID        │ Account Number
-▼                    ▼
-┌────────────────┐   ┌────────────────────────┐
-│ Edit Customer  │   │  Withdrawal  TC023      │
-│ TC021          │   │  Fund Transfer TC025    │
-│ Reads Customer │   │  Reads Account Number   │
-│ Updates City   │   │  Processes Transactions │
-│ and State      │   └────────────────────────┘
-└────────────────┘
+
+- 👤 **New Customer**
+  - TC010 — Creates Male Customer
+  - TC011 — Creates Female Customer
+  - 💾 Saves **Customer ID** → `customerData.json`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ Customer ID flows down
+
+- 🏦 **New Account**
+  - TC012 — Creates Savings Account
+  - TC013 — Creates Current Account
+  - 📖 Reads **Customer ID** ← `customerData.json`
+  - 💾 Saves **Account Number** → `customerData.json`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ Splits into two paths
+
+- ✏️ **Edit Customer** ← receives Customer ID
+  - TC021 — Updates City and State
+  - TC022 — Validates blank and invalid Customer ID
+
+- 💸 **Withdrawal** ← receives Account Number
+  - TC023 — Processes debit transaction
+  - TC024 — Validates blank and invalid inputs
+
+- 💱 **Fund Transfer** ← receives two Account Numbers
+  - TC025 — Processes fund transfer between accounts
+  - TC026 — Validates blank and invalid inputs
+
+- 🚪 **Logout** ← no data dependency
+  - TC027 — Ends session and validates login page
 
 ## Live Flow Diagram
 https://rajveer-saxena-qa.github.io/ai-qa-portfolio/test-flow-diagram.html
