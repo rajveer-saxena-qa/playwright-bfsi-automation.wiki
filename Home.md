@@ -1,4 +1,4 @@
-Welcome to the ai-qa-portfolio wiki!
+Welcome to the playwright-bfsi-automation wiki!
 
 # Playwright BFSI Automation — Rajveer Saxena
 
