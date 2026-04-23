@@ -53,4 +53,4 @@ Pass Rate: 100%
   - TC027 — Ends session and validates login page
 
 ## Live Flow Diagram
-https://rajveer-saxena-qa.github.io/ai-qa-portfolio/test-flow-diagram.html
+https://rajveer-saxena-qa.github.io/playwright-bfsi-automation/test-flow-diagram.html
