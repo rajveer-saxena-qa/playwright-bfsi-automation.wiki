@@ -6,7 +6,7 @@ Playwright installed
 
 ## Setup
 1. Clone the repository
-   git clone https://github.com/rajveer-saxena-qa/ai-qa-portfolio.git
+   git clone https://github.com/rajveer-saxena-qa/playwright-bfsi-automation.git
 
 2. Install dependencies
    npm install
