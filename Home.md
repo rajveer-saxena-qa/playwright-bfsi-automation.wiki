@@ -1,6 +1,6 @@
 Welcome to the ai-qa-portfolio wiki!
 
-# AI QA Portfolio — Rajveer Saxena
+# Playwright BFSI Automation — Rajveer Saxena
 
 ## Overview
 
